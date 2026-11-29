@@ -26,7 +26,7 @@
 ##Make changes or cancellation easier to manage.
 
 Scope:
-
+Be unable to give a working prototype to showcase to stakeholders.
 
 Assumptions:
 That all users have access to wifi.
@@ -41,18 +41,23 @@ if the staff need to check the system to see appointments for them or are sent a
 
 
 Requirements:
-The system shall display appointment slots from lecterers that are currently available. *
-The system shall stop the need for staff to manually adjust the appointments by managing the appointments. 
-The system will protect info about students and appointments by making it not accessable to users who are not the students or lecurer. 
-The system shall take given a appointment and will add them to that lectuers appointments secudule. *
-The system shall record date of time of appointments. *
-The system shall allow students to manage their appointments by creating, updating and canceling their appointments. *
-The system shall allow lectures to manage, create, update their appointment slots and confirm appointments. *
-The system shall send an automated email to both students and lectures of approved meeting.
-The system shall allow admin to manage students and lectuers to the system. *
-The system shall allow admins to proform adminatraive tasks, how many sessions have occured in weeks or months. *
-The system shall display info such as the contact info for student services and appointment in a tidy display with no other info obsuring each other.
-The system shall allow admins to scroll throw student and lectuer lists. *
+ID  Requirement  Type  Priority  Source  Rationale  Verification
+CR01  The system shall display appointment slots from lecturers that are currently available.  Candidate requirement.  Should have.  Lecturers need to be able to show times they are available for booking by students. After a lecturer has created an appointment, have a student try to see if it is available for booking. 
+NFR01  The system shall stop the need for staff to manually adjust the appointments by managing the appointments.  Non-Functional Requirement.  Should have.  Staff need. System should take care of this issue.  Ask lecturers if they have needed to manually adjust appointments.
+FR01	The system will protect info about students and appointments by making it not accessible to users who are not the students or lecturer. Functional Requirement.	Must.	Student privacy.	Students’ information must be kept private.	Have someone try and get into the system who isn’t registered.
+CR02	The system shall take a given appointment and will add them to those lecturers appointments schedules. Candidate requirement	Should have	Building a proper system.	The system should take an agreed upon appointment time and add it to the lectuerers appointment schedule, so they know when they must go to it.	Ask the lecturer to see if they can view the appointments they have with students in the system.
+CR03	The system shall record date of time of appointments. Candidate requirement	Should have	Building a proper system.	Appointments need a date and time so that it can be given to the students and lecturers about their appointment.	Ask student or lectuer if the system has given them the date and time of their appointments in their bookings.
+CR04	The system shall allow students to manage their appointments by creating, updating and cancelling their appointments. Candidate requirement	Should have	Building a proper system	Students need to be able to cancel their appointments in case they can’t make it due to being sick or other reasons.	Ask a student to schedule an appointment with a lecturer or cancel an already existing one. 
+CR05	The system shall allow lectures to manage, create, update their appointment slots and confirm appointments. Candidate requirement	Should have	Building a proper system	The lecturers need to be able to create, update, and manage their appointments so they can set schedules they are free to have one and manage it in chase they need to remove it. 	Have a lecturer create an appointment slot and update it by changing the time of the slot or cancelling it.
+NFR02	The system shall send an automated email to both students and lectures of approved meeting. Non-Functional Requirement	Should have	Student and Staff assistance.	Students and Staff should have an alternative method as to see their scheduled bookings.	Have a student make an appointment with a lecturer and see if both receive an email afterwards. 
+CR06	The system shall allow admin to manage students and lectuers to the system. Candidate requirement.	Should have	Building a proper system	Administration needs to manage the students and lecturers leaving and entering the collage.	Have an administrator add a student to the system.
+CR07	The system shall allow admins to preform administrative tasks, see how many sessions have occurred in weeks or months. Candidate requirement	Should have	Building a proper system	The admins need data to show many times students are requesting services.	Have an administrator view the recorded sessions amount in the form of a graph.
+NFR03	The system shall display info such as the contact info for student services and appointment in a tidy display with no other info obscuring each other. Non-Functional Requirement	Should have.	Student need.	Students need to be able to clearly see contact info, such as people with slightly bad eyesight or dyslexia.	Have students read through the contact info and appointments and ask whether or not they could read the text with any difficulties.
+CR08	The system shall allow admins to scroll throw student and lecturer lists. Candidate requirement.	Should have	Building a proper system	Lists containing students and lecturers would be much too long to fit on one screen, so having the ability to scroll makes it neater to view.	Have an admin view the students and lecturer list and see if they can see a scroll bar. If so have them try to scroll down the list.
+
+Requirments modules
+In Report document.
+
 
 Quality requirments:
 Security:
@@ -80,10 +85,10 @@ Deleted some reqirments
 Turned fuctional requirments to candidate 
 
 Agile requirments
-ID
-CR    The student is not able to view another student's information such as appointments.  CR  Proposed  Candidate  Secruity  Secuity test.
-NFR   The system should load under four seconds NF Proposed Candidate search feedback Timed load test.   
-NFR   The user should revieve an email once they have made a booking.   NFR   Proposed   candidate   Functionity feedback   Email test.
+ID  Statement	 Type	 Priority	Source	Why 	Check
+CR    The student is not able to view another student's information such as appointments.  CR  Proposed  Candidate  Secruity  Secuity test.  Have a student check to see if they can see students that have appointments with lecturers by checking lecturers offered appointments. 
+NFR   The system should load under four seconds NF Proposed Candidate search feedback Timed load test.  Have a stop watch, physical or digital, to count how long it takes for the page to load. 
+NFR   The user should revieve an email once they have made a booking.   NFR   Proposed   candidate   Functionity feedback   Email test.  Have a lecturer make an appointment slot and have a student book it, then see whether or not they get an email afterwards.
 
 
 
